@@ -4,7 +4,7 @@ An advanced end-to-end AI-powered healthcare platform designed for automated Che
 
 ---
 
-## 🚀 Project Overview & Architecture
+## Project Overview & Architecture
 
 InnoTech integrates computer vision, deep learning, and natural language processing to assist medical professionals in accurate diagnosis and report analysis:
 
@@ -28,7 +28,7 @@ InnoTech integrates computer vision, deep learning, and natural language process
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
 chest-xray-ai/
@@ -56,7 +56,10 @@ NLP & RAG Engineers
 Backend & Mobile Developers
 
 ---
-## 📦 Full Dataset Access
+##  Full Dataset Access
 You can access and download the complete normalized chest X-ray images and dataset files via our shared Google Drive link:
 👉 [InnoTech Full Dataset (Google Drive)](https://drive.google.com/drive/folders/1scUXXUmXp3qK9Xfbn4icefYhZhrnq-J1?usp=sharing)
+
 UI Application ->https://github.com/Moaz221/STELLARIS
+
+Link APP->https://github.com/Moaz221/STELLARIS/releases/download/optimal-build-23/STELLARIS-optimal-23.apk
