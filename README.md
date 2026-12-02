@@ -55,6 +55,13 @@ NLP & RAG Engineers
 
 Backend & Mobile Developers
 
+Member:
+Ereny habib zakaria
+Moaz Ragab Kamel
+Ahmed Kamel
+Ahmed Arafat
+Abdelrahman Khalily
+
 ---
 ##  Full Dataset Access
 You can access and download the complete normalized chest X-ray images and dataset files via our shared Google Drive link:
